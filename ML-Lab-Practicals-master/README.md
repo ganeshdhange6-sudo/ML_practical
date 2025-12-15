@@ -115,8 +115,8 @@ Each practical folder contains:
 ---
 
 ## Author
-Manoj Pawar  
-(23030331245027)
+Ganesh Dhange
+(23030331245025)
 B.Tech – Computer Engineering
 
 ---
